@@ -1,0 +1,24 @@
+[project]
+name = "redec"
+authors = [
+    { name = "Ly Hon Quang", email = "lyhonquang@gmail.com" }
+]
+version = "0.1.0"
+description = "ReDec: Adaptive reasoning for better decision"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "tiktoken>=0.14.0",
+    "torch>=2.15.0",
+    "transformers>=5.26.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
